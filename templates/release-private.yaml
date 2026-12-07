@@ -15,6 +15,11 @@
 # github-pages needs the deployment tag rule v*.*.* (Pages creates it allowing
 # the default branch only).
 #
+# Pages keeps one deployment per commit: deploying a commit again reports
+# success and serves what the first deploy of that commit put there. Cut a
+# final release on a commit of its own, never on the commit of its
+# prerelease, or Pages keeps serving the prerelease's files (#83078).
+#
 # Sealed plugin? Replace "make zip" with "make seal" and ship
 # build/<repo>_sealed.zip — a leaked URL then still yields nothing without
 # fylr's private key (see fylr-plugin-example-licensed for the live pattern).
